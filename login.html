@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KitchenHUB — Вход</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="auth">
+        <section class="auth__section">
+            <a href="index.html" class="auth__logo">KitchenHUB<span>.</span></a>
+            <a href="index.html" class="auth__back">← На главную</a>
+            <div class="auth__card">
+                <h1 class="auth__title">С возвращением!</h1>
+
+                <p class="auth__description">
+                    Войдите в свой аккаунт,
+                    чтобы продолжить.
+                </p>
+
+                <form class="auth__form" action="https://echo.htmlacademy.ru/" method="post">
+                    <label class="auth__label" for="login-email">
+                        Электронная почта
+                    </label>
+
+                    <input class="auth__input" type="email" id="login-email" name="email" required>
+
+                    <label class="auth__label" for="login-password">
+                        Пароль
+                    </label>
+
+                    <input class="auth__input" type="password" id="login-password" name="password" required>
+
+                    <button class="auth__button" type="submit">
+                        Войти
+                    </button>
+                </form>
+
+                <p class="auth__switch">
+                    Нет аккаунта?
+                    <a href="register.html">Зарегистрироваться</a>
+                </p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
+
