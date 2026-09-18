@@ -264,7 +264,7 @@ main{
 /* Footer */
 
 .footer{
-    padding:60px 72px 25px;
+    padding:65px 72px 25px;
     background:#1a1b17;
     color:#fff;
 }
@@ -274,7 +274,7 @@ main{
     justify-content:space-between;
     max-width:1300px;
     margin:0 auto;
-    padding-bottom:55px;
+    padding-bottom:58px;
 }
 
 .footer__logo{
@@ -287,16 +287,23 @@ main{
 }
 
 .footer__description{
+    max-width:230px;
     margin-top:12px;
     color:#aaa89f;
     font-size:14px;
+    line-height:1.5;
+}
+
+.footer__menus{
+    display:flex;
+    gap:75px;
 }
 
 .footer__navigation{
     display:flex;
     flex-direction:column;
     gap:12px;
-    min-width:150px;
+    min-width:120px;
 }
 
 .footer__title{
@@ -313,7 +320,7 @@ main{
 }
 
 .footer__navigation a:hover{
-    color:#fff;
+    color:#e05221;
 }
 
 .footer__bottom{
@@ -522,6 +529,388 @@ main{
     line-height:1.5;
 }
 
+/* Catalog Pages */
+
+.navigation__active{
+    color:#1a1b17 !important;
+}
+
+.navigation__active::after{
+    width:100% !important;
+}
+
+.catalog{
+    min-height:calc(100vh - 106px);
+    padding:70px 72px 90px;
+}
+
+.catalog__hero{
+    max-width:900px;
+    margin-bottom:82px;
+}
+
+.catalog__eyebrow{
+    color:#e05221;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:.5px;
+    margin-bottom:25px;
+}
+
+.catalog__title{
+    font-size:68px;
+    line-height:1.06;
+    letter-spacing:-3px;
+    margin-bottom:28px;
+}
+
+.catalog__description{
+    max-width:680px;
+    color:#615f56;
+    font-size:20px;
+    line-height:1.55;
+}
+
+.catalog__section{
+    max-width:1200px;
+}
+
+.catalog__heading{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:25px;
+}
+
+.catalog__heading h2{
+    font-size:30px;
+}
+
+.catalog__heading p,
+.catalog__heading a{
+    color:#615f56;
+    font-size:14px;
+}
+
+.catalog__heading a{
+    color:#e05221;
+    font-weight:600;
+}
+
+.cuisine-cards,
+.recipe-cards{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.cuisine-card{
+    min-height:280px;
+    padding:30px;
+    border-radius:26px;
+    transition:transform .2s;
+}
+
+.cuisine-card:hover{
+    transform:translateY(-4px);
+}
+
+.cuisine-card--italian{
+    background:#e7eadf;
+}
+
+.cuisine-card--japanese{
+    background:#f2dfd8;
+}
+
+.cuisine-card--mexican{
+    background:#f1e4b6;
+}
+
+.cuisine-card--korean{
+    background:#e2e2d6;
+}
+
+.cuisine-card__flag{
+    display:block;
+    font-size:32px;
+    margin-bottom:28px;
+}
+
+.cuisine-card__country,
+.recipe-card__category{
+    color:#e05221;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.4px;
+}
+
+.cuisine-card h3{
+    font-size:27px;
+    letter-spacing:-.7px;
+    margin:9px 0 11px;
+}
+
+.cuisine-card > p:not(.cuisine-card__country){
+    max-width:330px;
+    color:#615f56;
+    font-size:15px;
+    line-height:1.5;
+}
+
+.cuisine-card__link{
+    display:block;
+    margin-top:28px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.recipe-card{
+    overflow:hidden;
+    background:#fff;
+    border-radius:26px;
+    transition:transform .2s;
+}
+
+.recipe-card:hover{
+    transform:translateY(-4px);
+}
+
+.recipe-card img,
+.recipe-card__visual{
+    display:block;
+    width:100%;
+    height:205px;
+}
+
+.recipe-card img{
+    object-fit:cover;
+}
+
+.recipe-card__visual{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:75px;
+}
+
+.recipe-card--ramen .recipe-card__visual{
+    background:#ead9c4;
+}
+
+.recipe-card--tacos .recipe-card__visual{
+    background:#f1e0a7;
+}
+
+.recipe-card--bibimbap .recipe-card__visual{
+    background:#dfded0;
+}
+
+.recipe-card__content{
+    padding:24px;
+}
+
+.recipe-card h3{
+    font-size:24px;
+    letter-spacing:-.6px;
+    margin:9px 0 11px;
+}
+
+.recipe-card__content > p:not(.recipe-card__category){
+    min-height:44px;
+    color:#615f56;
+    font-size:14px;
+    line-height:1.55;
+}
+
+.recipe-card__info{
+    display:flex;
+    gap:16px;
+    margin-top:22px;
+    color:#615f56;
+    font-size:12px;
+    font-weight:600;
+}
+
+/* Recipe Page */
+
+.recipe-page{
+    padding:55px 72px 100px;
+}
+
+.recipe-page__hero{
+    display:flex;
+    align-items:center;
+    gap:85px;
+    max-width:1250px;
+    margin:0 auto 90px;
+}
+
+.recipe-page__intro{
+    width:50%;
+}
+
+.recipe-page__back{
+    display:inline-block;
+    margin-bottom:42px;
+    color:#615f56;
+    font-size:14px;
+    font-weight:500;
+}
+
+.recipe-page__back:hover{
+    color:#e05221;
+}
+
+.recipe-page__category,
+.recipe-page__label{
+    color:#e05221;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.5px;
+}
+
+.recipe-page h1{
+    margin:14px 0 24px;
+    font-size:68px;
+    line-height:1.05;
+    letter-spacing:-3px;
+}
+
+.recipe-page__description{
+    max-width:520px;
+    color:#615f56;
+    font-size:18px;
+    line-height:1.6;
+}
+
+.recipe-page__details{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:30px;
+}
+
+.recipe-page__details span{
+    padding:10px 14px;
+    border-radius:20px;
+    background:#e8e4d8;
+    color:#615f56;
+    font-size:13px;
+    font-weight:600;
+}
+
+.recipe-page__photo{
+    width:50%;
+    min-height:430px;
+    overflow:hidden;
+    border-radius:30px;
+    background:#f1eee3;
+}
+
+.recipe-page__photo img{
+    display:block;
+    width:100%;
+    height:430px;
+    object-fit:cover;
+}
+
+.recipe-page__photo--ramen,
+.recipe-page__photo--tacos,
+.recipe-page__photo--bibimbap{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:14px;
+    font-size:100px;
+}
+
+.recipe-page__photo--ramen{
+    background:#ead9c4;
+}
+
+.recipe-page__photo--tacos{
+    background:#f1e0a7;
+}
+
+.recipe-page__photo--bibimbap{
+    background:#dfded0;
+}
+
+.recipe-page__photo span{
+    color:#615f56;
+    font-size:14px;
+}
+
+.recipe-page__content{
+    display:grid;
+    grid-template-columns:minmax(290px,.8fr) 1.2fr;
+    gap:100px;
+    max-width:1100px;
+    margin:0 auto;
+}
+
+.recipe-page__content h2{
+    margin:12px 0 25px;
+    font-size:32px;
+}
+
+.ingredients__list{
+    list-style:none;
+}
+
+.ingredients__list li{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    padding:14px 0;
+    border-bottom:1px solid #e5e0d4;
+    color:#615f56;
+    font-size:14px;
+}
+
+.ingredients__list b{
+    color:#1a1b17;
+    font-weight:600;
+    white-space:nowrap;
+}
+
+.method__list{
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+    list-style:none;
+    counter-reset:step;
+}
+
+.method__list li{
+    position:relative;
+    min-height:44px;
+    padding-left:62px;
+    color:#615f56;
+    font-size:16px;
+    line-height:1.55;
+}
+
+.method__list li::before{
+    position:absolute;
+    top:0;
+    left:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    background:#fff;
+    color:#e05221;
+    content:counter(step,decimal-leading-zero);
+    counter-increment:step;
+    font-size:12px;
+    font-weight:700;
+}
+
 /* Responsive */
 
 @media(max-width:1000px){
@@ -566,6 +955,34 @@ main{
 
     .about__features{
         flex-direction:column;
+    }
+
+    .catalog{
+        padding:50px 35px 60px;
+    }
+
+    .catalog__title{
+        font-size:58px;
+    }
+
+    .recipe-page{
+        padding:45px 35px 70px;
+    }
+
+    .recipe-page__hero{
+        align-items:flex-start;
+        flex-direction:column;
+        gap:40px;
+        margin-bottom:65px;
+    }
+
+    .recipe-page__intro,
+    .recipe-page__photo{
+        width:100%;
+    }
+
+    .recipe-page__content{
+        gap:55px;
     }
 }
 
@@ -627,6 +1044,10 @@ main{
         padding-bottom:40px;
     }
 
+    .footer__menus{
+        gap:50px;
+    }
+
     .footer__bottom{
         flex-direction:column;
         gap:8px;
@@ -679,5 +1100,78 @@ main{
 
     .about__feature{
         padding:25px;
+    }
+
+    .catalog{
+        padding:40px 24px 50px;
+    }
+
+    .catalog__hero{
+        margin-bottom:55px;
+    }
+
+    .catalog__title{
+        font-size:45px;
+        letter-spacing:-2px;
+    }
+
+    .catalog__description{
+        font-size:17px;
+    }
+
+    .catalog__heading{
+        align-items:flex-start;
+        flex-direction:column;
+        gap:8px;
+    }
+
+    .catalog__heading h2{
+        font-size:27px;
+    }
+
+    .cuisine-cards,
+    .recipe-cards{
+        grid-template-columns:1fr;
+    }
+
+    .cuisine-card{
+        min-height:250px;
+    }
+
+    .recipe-page{
+        padding:30px 24px 55px;
+    }
+
+    .recipe-page__hero{
+        gap:30px;
+        margin-bottom:50px;
+    }
+
+    .recipe-page__back{
+        margin-bottom:34px;
+    }
+
+    .recipe-page h1{
+        font-size:47px;
+        letter-spacing:-2px;
+    }
+
+    .recipe-page__description{
+        font-size:16px;
+    }
+
+    .recipe-page__photo,
+    .recipe-page__photo img{
+        min-height:320px;
+        height:320px;
+    }
+
+    .recipe-page__content{
+        grid-template-columns:1fr;
+        gap:50px;
+    }
+
+    .recipe-page__content h2{
+        font-size:29px;
     }
 }

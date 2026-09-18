@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KitchenHUB — Домашний рамен</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">KitchenHUB<span>.</span></a>
+
+        <nav class="navigation">
+            <a href="index.html">Главная</a>
+            <a href="cuisines.html">Кухни мира</a>
+            <a href="recipes.html" class="navigation__active">Рецепты</a>
+            <a href="about.html">О проекте</a>
+        </nav>
+
+        <a href="login.html" class="login-button">Войти</a>
+    </header>
+
+    <main class="recipe-page">
+        <section class="recipe-page__hero">
+            <div class="recipe-page__intro">
+                <a href="recipes.html" class="recipe-page__back">← Все рецепты</a>
+                <p class="recipe-page__category">ЯПОНСКАЯ КУХНЯ</p>
+                <h1>Домашний<br>рамен</h1>
+                <p class="recipe-page__description">
+                    Ароматный бульон, лапша и любимые дополнения — уютный ужин
+                    в глубокой тарелке.
+                </p>
+
+                <div class="recipe-page__details">
+                    <span>⏱ 45 минут</span>
+                    <span>◌ 2 порции</span>
+                    <span>Средне</span>
+                </div>
+            </div>
+
+            <div class="recipe-page__photo recipe-page__photo--ramen"><img src="media/ramen.jpg" alt="Рамен"></div>
+        </section>
+
+        <section class="recipe-page__content">
+            <div class="ingredients">
+                <p class="recipe-page__label">ЧТО ПОНАДОБИТСЯ</p>
+                <h2>Ингредиенты</h2>
+
+                <ul class="ingredients__list">
+                    <li><span>Куриный бульон</span><b>700 мл</b></li>
+                    <li><span>Лапша для рамена</span><b>180 г</b></li>
+                    <li><span>Яйца</span><b>2 шт.</b></li>
+                    <li><span>Куриное филе</span><b>200 г</b></li>
+                    <li><span>Соевый соус</span><b>3 ст. л.</b></li>
+                    <li><span>Зелёный лук</span><b>по вкусу</b></li>
+                </ul>
+            </div>
+
+            <div class="method">
+                <p class="recipe-page__label">КАК ГОТОВИТЬ</p>
+                <h2>Приготовление</h2>
+
+                <ol class="method__list">
+                    <li>Отварите яйца 6–7 минут, затем охладите и очистите.</li>
+                    <li>Нарежьте курицу и обжарьте на сухой сковороде до готовности.</li>
+                    <li>Прогрейте бульон с соевым соусом.</li>
+                    <li>Отдельно сварите лапшу согласно инструкции на упаковке.</li>
+                    <li>Разложите лапшу по тарелкам, залейте бульоном и добавьте курицу, яйцо и лук.</li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__main">
+            <div class="footer__brand">
+                <a href="index.html" class="footer__logo">KitchenHUB<span>.</span></a>
+                <p class="footer__description">Открой вкус всего мира.</p>
+            </div>
+
+            <div class="footer__menus">
+                <nav class="footer__navigation">
+                    <p class="footer__title">Навигация</p>
+                    <a href="index.html">Главная</a>
+                    <a href="about.html">О проекте</a>
+                </nav>
+
+                <nav class="footer__navigation">
+                    <p class="footer__title">Откройте</p>
+                    <a href="cuisines.html">Кухни мира</a>
+                    <a href="recipes.html">Рецепты</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <p>© 2026 KitchenHUB</p>
+            <p>Готовь с удовольствием.</p>
+        </div>
+    </footer>
+</body>
+</html>
