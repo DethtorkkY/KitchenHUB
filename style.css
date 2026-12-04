@@ -221,6 +221,147 @@ main{
     border-radius:34px;
 }
 
+/* Bootstrap Navigation */
+
+.header .container-fluid{
+    display:flex;
+    align-items:center;
+}
+
+.header .navbar-brand{
+    margin-right:0;
+}
+
+.header .navbar-collapse{
+    align-items:center;
+}
+
+.header .navbar-toggler{
+    padding:7px 9px;
+    border-color:#e5e0d4;
+    box-shadow:none;
+}
+
+.header .navbar-toggler:focus{
+    box-shadow:0 0 0 .18rem rgba(224,82,33,.18);
+}
+
+.dish-carousel{
+    position:relative;
+    width:570px;
+    height:500px;
+    overflow:hidden;
+    border:1px solid #e5e0d4;
+    border-radius:34px;
+    background:#f1eee3;
+    isolation:isolate;
+}
+
+.dish-carousel img{
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+    transition:transform .5s ease;
+}
+
+.dish-carousel__slide:hover img{
+    transform:scale(1.04);
+}
+
+/* Lightweight Carousel */
+
+.dish-carousel__track{
+    position:relative;
+    width:100%;
+    height:100%;
+}
+
+.dish-carousel__slide{
+    position:absolute;
+    inset:0;
+    display:block;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .45s ease;
+}
+
+.dish-carousel__slide.is-active{
+    opacity:1;
+    pointer-events:auto;
+}
+
+.dish-carousel__arrow{
+    position:absolute;
+    top:50%;
+    z-index:3;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:44px;
+    height:44px;
+    padding:0;
+    border:1px solid rgba(26,27,23,.08);
+    border-radius:50%;
+    background:rgba(255,255,255,.92);
+    color:#1a1b17;
+    font-size:22px;
+    line-height:1;
+    opacity:0;
+    cursor:pointer;
+    transform:translateY(-50%);
+    transition:opacity .2s,background .2s;
+}
+
+.dish-carousel__arrow:hover{
+    border-color:#e05221;
+    background:#e05221;
+    color:#fff;
+}
+
+.dish-carousel__arrow--prev{
+    left:18px;
+}
+
+.dish-carousel__arrow--next{
+    right:18px;
+}
+
+.dish-carousel:hover .dish-carousel__arrow{
+    opacity:1;
+}
+
+.dish-carousel__arrow:focus-visible,
+.dish-carousel__dots button:focus-visible{
+    outline:3px solid #e05221;
+    outline-offset:3px;
+}
+
+.dish-carousel__dots{
+    position:absolute;
+    bottom:10px;
+    left:22px;
+    z-index:3;
+    display:flex;
+    gap:8px;
+}
+
+.dish-carousel__dots button{
+    width:7px;
+    height:7px;
+    padding:0;
+    border:0;
+    border-radius:50%;
+    background:rgba(255,255,255,.55);
+    cursor:pointer;
+    transition:transform .2s,background .2s;
+}
+
+.dish-carousel__dots button.is-active{
+    background:#fff;
+    transform:scale(1.25);
+}
+
 /* Cuisines */
 
 .cuisines{
@@ -335,6 +476,21 @@ main{
 .footer__bottom p{
     color:#77766f;
     font-size:12px;
+}
+
+.footer__to-top{
+    padding:0;
+    border:0;
+    background:transparent;
+    color:#aaa89f;
+    font-family:'Inter',sans-serif;
+    font-size:12px;
+    cursor:pointer;
+    transition:color .2s;
+}
+
+.footer__to-top:hover{
+    color:#e05221;
 }
 /* Auth Pages */
 .auth{
@@ -527,6 +683,29 @@ main{
     color:#615f56;
     font-size:14px;
     line-height:1.5;
+}
+
+.about__map{
+    display:grid;
+    grid-template-columns:1fr 1.15fr;
+    align-items:center;
+    gap:45px;
+    margin-bottom:0;
+}
+
+.about__map .about__eyebrow{
+    margin-bottom:16px;
+}
+
+.about__map .about__subtitle{
+    margin-bottom:18px;
+}
+
+.about__map iframe{
+    width:100%;
+    height:310px;
+    border:0;
+    border-radius:24px;
 }
 
 /* Catalog Pages */
@@ -936,6 +1115,10 @@ main{
         width:100%;
     }
 
+    .dish-carousel{
+        width:100%;
+    }
+
     .cuisines{
         padding-left:35px;
         padding-right:35px;
@@ -955,6 +1138,11 @@ main{
 
     .about__features{
         flex-direction:column;
+    }
+
+    .about__map{
+        grid-template-columns:1fr;
+        gap:30px;
     }
 
     .catalog{
@@ -983,6 +1171,29 @@ main{
 
     .recipe-page__content{
         gap:55px;
+    }
+}
+
+@media(max-width:991px){
+    .header .navbar-collapse{
+        margin-top:14px;
+        padding:18px;
+        border:1px solid #e5e0d4;
+        border-radius:20px;
+        background:#fff;
+    }
+
+    .header .navigation{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:19px;
+        margin:0 0 22px;
+    }
+
+    .header .login-button{
+        display:flex;
+        margin-left:0;
+        width:max-content;
     }
 }
 
@@ -1024,6 +1235,27 @@ main{
 
     .dish-placeholder{
         height:350px;
+    }
+
+    .dish-carousel{
+        height:350px;
+        border-radius:26px;
+    }
+
+    .dish-carousel__arrow{
+        opacity:1;
+    }
+
+    .dish-carousel__arrow--prev{
+        left:12px;
+    }
+
+    .dish-carousel__arrow--next{
+        right:12px;
+    }
+
+    .header .navbar-collapse.show .navigation{
+        display:flex;
     }
 
     .cuisines{
@@ -1100,6 +1332,11 @@ main{
 
     .about__feature{
         padding:25px;
+    }
+
+    .about__map iframe{
+        height:260px;
+        border-radius:20px;
     }
 
     .catalog{
