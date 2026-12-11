@@ -9,17 +9,25 @@
 </head>
 
 <body>
-    <header class="header">
-        <a href="index.html" class="logo">KitchenHUB<span>.</span></a>
+    <header class="header navbar navbar-expand-lg">
+        <div class="container-fluid px-0">
+            <a href="index.html" class="logo navbar-brand">KitchenHUB<span>.</span></a>
 
-        <nav class="navigation">
-            <a href="index.html">Главная</a>
-            <a href="cuisines.html">Кухни мира</a>
-            <a href="recipes.html" class="navigation__active">Рецепты</a>
-            <a href="about.html">О проекте</a>
-        </nav>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-navigation" aria-controls="main-navigation" aria-expanded="false" aria-label="Открыть меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-        <a href="login.html" class="login-button">Войти</a>
+            <div class="collapse navbar-collapse" id="main-navigation">
+                <nav class="navigation navbar-nav">
+                    <a href="index.html">Главная</a>
+                    <a href="cuisines.html">Кухни мира</a>
+                    <a href="recipes.html" class="navigation__active" aria-current="page">Рецепты</a>
+                    <a href="about.html">О проекте</a>
+                </nav>
+
+                <a href="login.html" class="login-button">Войти</a>
+            </div>
+        </div>
     </header>
 
     <main class="recipe-page">

@@ -9,17 +9,25 @@
 </head>
 
 <body>
-    <header class="header">
-        <a href="index.html" class="logo">KitchenHUB<span>.</span></a>
+    <header class="header navbar navbar-expand-lg">
+        <div class="container-fluid px-0">
+            <a href="index.html" class="logo navbar-brand">KitchenHUB<span>.</span></a>
 
-        <nav class="navigation">
-            <a href="index.html">Главная</a>
-            <a href="cuisines.html" class="navigation__active">Кухни мира</a>
-            <a href="recipes.html">Рецепты</a>
-            <a href="about.html">О проекте</a>
-        </nav>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-navigation" aria-controls="main-navigation" aria-expanded="false" aria-label="Открыть меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-        <a href="login.html" class="login-button">Войти</a>
+            <div class="collapse navbar-collapse" id="main-navigation">
+                <nav class="navigation navbar-nav">
+                    <a href="index.html">Главная</a>
+                    <a href="cuisines.html" class="navigation__active" aria-current="page">Кухни мира</a>
+                    <a href="recipes.html">Рецепты</a>
+                    <a href="about.html">О проекте</a>
+                </nav>
+
+                <a href="login.html" class="login-button">Войти</a>
+            </div>
+        </div>
     </header>
 
     <main class="catalog">
@@ -45,7 +53,8 @@
 
             <div class="cuisine-cards">
                 <a href="recipes.html" class="cuisine-card cuisine-card--italian">
-                    <span class="cuisine-card__flag">🇮🇹</span>
+                    <img src="media/italy.jpg" alt="" class="cuisine-card__image" loading="lazy">
+                    <span class="cuisine-card__flag flag flag--italian" aria-hidden="true"></span>
                     <p class="cuisine-card__country">ИТАЛИЯ</p>
                     <h3>Итальянская кухня</h3>
                     <p>Паста, пицца и простые блюда с ярким вкусом.</p>
@@ -53,7 +62,8 @@
                 </a>
 
                 <a href="recipes.html" class="cuisine-card cuisine-card--japanese">
-                    <span class="cuisine-card__flag">🇯🇵</span>
+                    <img src="media/japan.png" alt="" class="cuisine-card__image" loading="lazy">
+                    <span class="cuisine-card__flag flag flag--japanese" aria-hidden="true"></span>
                     <p class="cuisine-card__country">ЯПОНИЯ</p>
                     <h3>Японская кухня</h3>
                     <p>Точность вкуса, лапша, рис и любимые соусы.</p>
@@ -61,7 +71,8 @@
                 </a>
 
                 <a href="recipes.html" class="cuisine-card cuisine-card--mexican">
-                    <span class="cuisine-card__flag">🇲🇽</span>
+                    <img src="media/mexica.jpg" alt="" class="cuisine-card__image" loading="lazy">
+                    <span class="cuisine-card__flag flag flag--mexican" aria-hidden="true"></span>
                     <p class="cuisine-card__country">МЕКСИКА</p>
                     <h3>Мексиканская кухня</h3>
                     <p>Пряности, кукуруза и блюда для шумной компании.</p>
@@ -69,7 +80,8 @@
                 </a>
 
                 <a href="recipes.html" class="cuisine-card cuisine-card--korean">
-                    <span class="cuisine-card__flag">🇰🇷</span>
+                    <img src="media/korea.jpg" alt="" class="cuisine-card__image" loading="lazy">
+                    <span class="cuisine-card__flag flag flag--korean" aria-hidden="true"></span>
                     <p class="cuisine-card__country">КОРЕЯ</p>
                     <h3>Корейская кухня</h3>
                     <p>Острота, ферментация и еда, которой хочется делиться.</p>

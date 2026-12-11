@@ -9,33 +9,64 @@
 </head>
 
 <body>
-    <header class="header">
-        <a href="index.html" class="logo">KitchenHUB<span>.</span></a>
+    <header class="header navbar navbar-expand-lg">
+        <div class="container-fluid px-0">
+            <a href="index.html" class="logo navbar-brand">KitchenHUB<span>.</span></a>
 
-        <nav class="navigation">
-            <a href="index.html">Главная</a>
-            <a href="cuisines.html">Кухни мира</a>
-            <a href="recipes.html">Рецепты</a>
-            <a href="about.html">О проекте</a>
-        </nav>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-navigation" aria-controls="main-navigation" aria-expanded="false" aria-label="Открыть меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-        <a href="login.html" class="login-button">Войти</a>
+            <div class="collapse navbar-collapse" id="main-navigation">
+                <nav class="navigation navbar-nav">
+                    <a href="index.html">Главная</a>
+                    <a href="cuisines.html">Кухни мира</a>
+                    <a href="recipes.html">Рецепты</a>
+                    <a href="about.html" class="navigation__active" aria-current="page">О проекте</a>
+                </nav>
+
+                <a href="login.html" class="login-button">Войти</a>
+            </div>
+        </div>
     </header>
 
     <main class="about">
         <section class="about__hero">
-            <p class="about__eyebrow">О ПРОЕКТЕ</p>
+            <div class="about__hero-content">
+                <p class="about__eyebrow">О ПРОЕКТЕ</p>
 
-            <h1 class="about__title">
-                Еда объединяет<br>
-                весь мир.
-            </h1>
+                <h1 class="about__title">
+                    Еда объединяет<br>
+                    весь мир.
+                </h1>
 
-            <p class="about__description">
-                KitchenHUB - это место, где можно открывать
-                кухни разных стран, находить новые рецепты
-                и вдохновляться приготовлением еды.
-            </p>
+                <p class="about__description">
+                    KitchenHUB - это место, где можно открывать
+                    кухни разных стран, находить новые рецепты
+                    и вдохновляться приготовлением еды.
+                </p>
+            </div>
+
+            <a href="cuisines.html" class="about__hero-cuisines">
+                <span class="about__hero-label">КАТАЛОГ KITCHENHUB</span>
+
+                <div class="about__hero-flags" aria-hidden="true">
+                    <span class="flag flag--italian"></span>
+                    <span class="flag flag--japanese"></span>
+                    <span class="flag flag--mexican"></span>
+                    <span class="flag flag--korean"></span>
+                </div>
+
+                <p>Италия · Япония<br>Мексика · Корея</p>
+
+                <div class="about__hero-stats">
+                    <span><b>4</b> кухни</span>
+                    <span><b>4</b> рецепта</span>
+                </div>
+
+                <p class="about__hero-note">Выберите страну, а дальше — блюдо для следующего ужина.</p>
+                <span class="about__hero-link">Смотреть кухни →</span>
+            </a>
         </section>
 
         <section class="about__content">

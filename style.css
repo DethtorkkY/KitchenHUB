@@ -22,6 +22,13 @@ a{
     color:inherit;
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible{
+    outline:3px solid #e05221;
+    outline-offset:3px;
+}
+
 
 /* Header */
 
@@ -397,8 +404,30 @@ main{
     transform:translateY(-2px);
 }
 
-.cuisine span{
-    font-size:17px;
+.flag{
+    display:inline-block;
+    width:22px;
+    height:16px;
+    flex-shrink:0;
+    border:1px solid rgba(26,27,23,.12);
+    border-radius:2px;
+    background-color:#fff;
+}
+
+.flag--italian{
+    background:linear-gradient(to right,#009246 0 33.33%,#fff 33.33% 66.66%,#ce2b37 66.66%);
+}
+
+.flag--japanese{
+    background:radial-gradient(circle at center,#bc002d 0 29%,transparent 30%),#fff;
+}
+
+.flag--mexican{
+    background:radial-gradient(circle at center,rgba(126,104,69,.7) 0 8%,transparent 9%),linear-gradient(to right,#006847 0 33.33%,#fff 33.33% 66.66%,#ce1126 66.66%);
+}
+
+.flag--korean{
+    background:radial-gradient(circle at center,#cd2e3a 0 19%,#0047a0 20% 37%,transparent 38%),#fff;
 }
 
 
@@ -608,8 +637,92 @@ main{
 }
 
 .about__hero{
-    max-width:850px;
+    position:relative;
+    max-width:1150px;
     margin-bottom:90px;
+}
+
+.about__hero-content{
+    max-width:850px;
+}
+
+.about__hero-cuisines{
+    position:absolute;
+    top:20px;
+    right:70px;
+    display:block;
+    width:385px;
+    padding:34px;
+    border:1px solid #e5e0d4;
+    border-radius:24px;
+    background:#fff;
+    transition:transform .2s;
+}
+
+.about__hero-cuisines:hover{
+    transform:translateY(-2px);
+}
+
+.about__hero-label{
+    display:block;
+    color:#e05221;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.4px;
+}
+
+.about__hero-flags{
+    display:flex;
+    gap:8px;
+    margin:30px 0 22px;
+}
+
+.about__hero-flags .flag{
+    width:48px;
+    height:34px;
+    border-radius:3px;
+}
+
+.about__hero-cuisines p{
+    color:#615f56;
+    font-size:15px;
+    line-height:1.55;
+}
+
+.about__hero-stats{
+    display:flex;
+    gap:28px;
+    margin:25px 0 18px;
+    padding:18px 0;
+    border-top:1px solid #e5e0d4;
+    border-bottom:1px solid #e5e0d4;
+}
+
+.about__hero-stats span{
+    display:flex;
+    flex-direction:column;
+    gap:3px;
+    color:#615f56;
+    font-size:12px;
+}
+
+.about__hero-stats b{
+    color:#1a1b17;
+    font-size:26px;
+    line-height:1;
+}
+
+.about__hero-cuisines .about__hero-note{
+    max-width:285px;
+    font-size:14px;
+}
+
+.about__hero-link{
+    display:block;
+    margin-top:23px;
+    color:#1a1b17;
+    font-size:14px;
+    font-weight:600;
 }
 
 .about__eyebrow{
@@ -784,14 +897,37 @@ main{
 }
 
 .cuisine-card{
+    position:relative;
     min-height:280px;
     padding:30px;
+    overflow:hidden;
     border-radius:26px;
     transition:transform .2s;
 }
 
 .cuisine-card:hover{
     transform:translateY(-4px);
+}
+
+.cuisine-card__image{
+    position:absolute;
+    inset:0;
+    z-index:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:.34;
+    transition:opacity .2s,transform .25s;
+}
+
+.cuisine-card > :not(.cuisine-card__image){
+    position:relative;
+    z-index:1;
+}
+
+.cuisine-card:hover .cuisine-card__image{
+    opacity:.42;
+    transform:scale(1.03);
 }
 
 .cuisine-card--italian{
@@ -812,7 +948,8 @@ main{
 
 .cuisine-card__flag{
     display:block;
-    font-size:32px;
+    width:42px;
+    height:30px;
     margin-bottom:28px;
 }
 
@@ -1090,6 +1227,21 @@ main{
     font-weight:700;
 }
 
+@media(prefers-reduced-motion:reduce){
+    html{
+        scroll-behavior:auto;
+    }
+
+    *,
+    *::before,
+    *::after{
+        scroll-behavior:auto !important;
+        transition-duration:.01ms !important;
+        animation-duration:.01ms !important;
+        animation-iteration-count:1 !important;
+    }
+}
+
 /* Responsive */
 
 @media(max-width:1000px){
@@ -1138,6 +1290,18 @@ main{
 
     .about__features{
         flex-direction:column;
+    }
+
+    .about__hero{
+        display:grid;
+        grid-template-columns:1fr;
+        gap:35px;
+    }
+
+    .about__hero-cuisines{
+        position:static;
+        width:100%;
+        max-width:470px;
     }
 
     .about__map{
@@ -1315,6 +1479,12 @@ main{
 
     .about__hero{
         margin-bottom:60px;
+        gap:28px;
+    }
+
+    .about__hero-cuisines{
+        max-width:none;
+        padding:26px 24px;
     }
 
     .about__title{

@@ -9,17 +9,25 @@
 </head>
 
 <body>
-    <header class="header">
-        <a href="index.html" class="logo">KitchenHUB<span>.</span></a>
+    <header class="header navbar navbar-expand-lg">
+        <div class="container-fluid px-0">
+            <a href="index.html" class="logo navbar-brand">KitchenHUB<span>.</span></a>
 
-        <nav class="navigation">
-            <a href="index.html">Главная</a>
-            <a href="cuisines.html">Кухни мира</a>
-            <a href="recipes.html" class="navigation__active">Рецепты</a>
-            <a href="about.html">О проекте</a>
-        </nav>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-navigation" aria-controls="main-navigation" aria-expanded="false" aria-label="Открыть меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-        <a href="login.html" class="login-button">Войти</a>
+            <div class="collapse navbar-collapse" id="main-navigation">
+                <nav class="navigation navbar-nav">
+                    <a href="index.html">Главная</a>
+                    <a href="cuisines.html">Кухни мира</a>
+                    <a href="recipes.html" class="navigation__active" aria-current="page">Рецепты</a>
+                    <a href="about.html">О проекте</a>
+                </nav>
+
+                <a href="login.html" class="login-button">Войти</a>
+            </div>
+        </div>
     </header>
 
     <main class="catalog">
@@ -45,7 +53,7 @@
 
             <div class="recipe-cards">
                 <a href="pasta.html" class="recipe-card recipe-card--pasta">
-                    <img src="media/pastaap.jpg" alt="Паста аль помодоро">
+                    <img src="media/pastaap.jpg" alt="Паста аль помодоро" loading="lazy">
 
                     <div class="recipe-card__content">
                         <p class="recipe-card__category">ИТАЛЬЯНСКАЯ КУХНЯ</p>
@@ -60,7 +68,7 @@
                 </a>
 
                 <a href="ramen.html" class="recipe-card recipe-card--ramen">
-                    <img src="media/ramen.jpg" alt="Рамен">
+                    <img src="media/ramen.jpg" alt="Рамен" loading="lazy">
 
                     <div class="recipe-card__content">
                         <p class="recipe-card__category">ЯПОНСКАЯ КУХНЯ</p>
@@ -75,7 +83,7 @@
                 </a>
 
                 <a href="tacos.html" class="recipe-card recipe-card--tacos">
-                    <img src="media/tako.jpg" alt="Тако с курицей">
+                    <img src="media/tako.jpg" alt="Тако с курицей" loading="lazy">
 
                     <div class="recipe-card__content">
                         <p class="recipe-card__category">МЕКСИКАНСКАЯ КУХНЯ</p>
@@ -90,7 +98,7 @@
                 </a>
 
                 <a href="bibimbap.html" class="recipe-card recipe-card--bibimbap">
-                    <img src="media/bibi.jpg" alt="Бибимбап">
+                    <img src="media/bibi.jpg" alt="Бибимбап" loading="lazy">
 
                     <div class="recipe-card__content">
                         <p class="recipe-card__category">КОРЕЙСКАЯ КУХНЯ</p>
